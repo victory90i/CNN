@@ -1,1 +1,23 @@
+# Local environment
 /mp_env
+
+# Ignore local data storage and generated datasets
+.gitignored_data/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Large data files and archives
+*.npy
+*.npz
+*.csv
+*.tsv
+*.gz
+*.zip
+*.tar
+*.tgz
+*.dat
+*.bin
+*.h5
+*.hdf5
+*.pkl
+*.pickle

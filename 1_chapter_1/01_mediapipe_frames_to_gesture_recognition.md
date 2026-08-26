@@ -280,7 +280,7 @@ def print_landmark_comparison(result):
         wl = world_lms[idx]
         print(f"{name}:")
         print(f"  Image  -> x={il.x:.3f}, y={il.y:.3f}, z={il.z:.3f}  (normalized)")
-        print(f"  World  -> x={wl.x:.3f}, y={wl.y:.3f}, z={wl.z:.3f}  (meters)")
+        print(f"  World  -> x={wl.x:.3f}, y={wl.y:.3f}, z={wl.z:.3f}  (meters)") v
 ```
 
 Notice: image-space `y` grows *downward* (0 = top of frame), while world-space uses a more conventional 3D coordinate system centered on the hand itself. Mixing these two up is a common source of "my angle math is backwards" bugs.
