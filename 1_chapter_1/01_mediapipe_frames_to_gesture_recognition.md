@@ -94,7 +94,7 @@ A **video** is not one continuous thing — it's an illusion built from a rapid 
 ### 2.1 A frame is just a grid of numbers
 
 Zoom into any frame and you'll find it's made of tiny colored squares called **pixels** (picture elements), arranged in a grid — say, 1920 pixels wide by 1080 pixels tall (this is "1080p"). Every pixel stores a color, and color is almost always represented as three numbers: how much **Red**, **Green**, and **Blue** light to mix (RGB), each typically ranging from 0–255.
-
+ 
 So a single color frame is really a 3D array of numbers:
 
 ```
@@ -280,7 +280,7 @@ def print_landmark_comparison(result):
         wl = world_lms[idx]
         print(f"{name}:")
         print(f"  Image  -> x={il.x:.3f}, y={il.y:.3f}, z={il.z:.3f}  (normalized)")
-        print(f"  World  -> x={wl.x:.3f}, y={wl.y:.3f}, z={wl.z:.3f}  (meters)") v
+        print(f"  World  -> x={wl.x:.3f}, y={wl.y:.3f}, z={wl.z:.3f}  (meters)") 
 ```
 
 Notice: image-space `y` grows *downward* (0 = top of frame), while world-space uses a more conventional 3D coordinate system centered on the hand itself. Mixing these two up is a common source of "my angle math is backwards" bugs.
